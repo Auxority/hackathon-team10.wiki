@@ -5,7 +5,7 @@ Pepper is semi-humanoid robot with many exploitable abilities. It can detect voi
 Build a framework for Pepper so that it can freely roam around the building and a user can interact with the tablet. Push this framework to GitHub. Build one “cool” feature on top this. Can Pepper relay coffee orders? Can Pepper find a specific person?
 
 **Preparation:**\
-To start, download the Choregraphesuite from: https://developer.softbankrobotics.com/pepper-2-5/downloads/pepper-naoqi-25-downloads-windows\
+To start, download the Choregraphesuite from: https://developer.softbankrobotics.com/pepper-2-5/downloads/pepper-naoqi-25-downloads-windows <br>
 The following documents will also be helpful:\
 **•User Guide:** http://doc.aldebaran.com/2-5/family/pepper_user_guide/index_pepper_user.html <br>
 **•Developer Guide:** http://doc.aldebaran.com/2-5/family/pepper_technical/index_dev_pepper.html <br>
